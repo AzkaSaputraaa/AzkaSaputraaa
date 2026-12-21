@@ -14,8 +14,8 @@ I build web apps with Next.js, TypeScript, and PostgreSQL, and mobile apps with 
 
 - **Web:** TypeScript, JavaScript, Next.js, PHP, HTML, CSS
 - **Mobile:** Flutter, Dart
-- **Data:** PostgreSQL, MySQL, Prisma, Firebase
-- **Tools:** Git, GitHub, Linux, VirtualBox, network troubleshooting
+- **Data:** PostgreSQL, MySQL, Prisma
+- **Tools:** Git, GitHub
 
 ## Contact
 
