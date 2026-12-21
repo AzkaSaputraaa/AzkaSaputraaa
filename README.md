@@ -5,7 +5,7 @@ Focused on building structured, responsive, and database-driven web applications
 
 - 🌱 Currently looking for **Web Application Developer Internship** opportunities
 - 📍 Semarang, Central Java, Indonesia
-- 💼 LinkedIn: [linkedin.com/in/azka-saputra-7328212b2](https://www.linkedin.com/in/azka-saputra-7328212b2)
+- 💼 LinkedIn: [www.linkedin.com/in/maulana-azka-rifki-saputra](www.linkedin.com/in/maulana-azka-rifki-saputra)
 
 ## Tech Stack
 - **Web & Mobile:** TypeScript, JavaScript, Next.js, PHP, HTML, CSS, Flutter, Dart
