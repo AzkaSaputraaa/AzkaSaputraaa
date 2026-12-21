@@ -12,7 +12,7 @@ Focused on building structured, responsive, and database-driven web applications
 - **Database & ORM:** PostgreSQL, MySQL, Prisma, Firebase
 - **Tools & Systems:** Git, GitHub, Linux, VirtualBox, Network Troubleshooting
 
-## Selected Projects
+## Projects
 
 - **SIPENTA** — Academic course schedule & facility dashboard built with Next.js, TypeScript, Prisma, and PostgreSQL.
 - **DentaLink** — Cross-platform mobile app for dental clinic bookings and preliminary screening built with Flutter/Dart.
