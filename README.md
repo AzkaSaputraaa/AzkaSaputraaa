@@ -1,19 +1,24 @@
-# Hi, I'm Maulana Azka Rifki Saputra 👋
+# Maulana Azka Rifki Saputra
 
-**Web Application Developer** · D3 Informatics Engineering student at Politeknik Negeri Semarang.  
-Focused on building structured, responsive, and database-driven web applications.
+Web Application Developer. D3 Informatics Engineering student at Politeknik Negeri Semarang (expected 2027), based in Semarang, Indonesia.
 
-- 🌱 Currently looking for **Web Application Developer Internship** opportunities
-- 📍 Semarang, Central Java, Indonesia
-- 💼 LinkedIn: [www.linkedin.com/in/maulana-azka-rifki-saputra](www.linkedin.com/in/maulana-azka-rifki-saputra)
-
-## Tech Stack
-- **Web & Mobile:** TypeScript, JavaScript, Next.js, PHP, HTML, CSS, Flutter, Dart
-- **Database & ORM:** PostgreSQL, MySQL, Prisma, Firebase
-- **Tools & Systems:** Git, GitHub, Linux, VirtualBox, Network Troubleshooting
+I build web apps with Next.js, TypeScript, and PostgreSQL, and mobile apps with Flutter. I'm looking for a Web Application Developer internship.
 
 ## Projects
 
-- **SIPENTA** — Academic course schedule & facility dashboard built with Next.js, TypeScript, Prisma, and PostgreSQL.
-- **DentaLink** — Cross-platform mobile app for dental clinic bookings and preliminary screening built with Flutter/Dart.
-- **Phalanx Security** — Web-based vulnerability assessment and credential leak checker developed as a team final project.
+- **SIPENTA**: scheduling dashboard for course timetables, rooms, and buildings. Next.js, TypeScript, Prisma, PostgreSQL.
+- **DentaLink**: mobile app for dental clinic booking and preliminary dental health checks. Flutter, Dart.
+- **Phalanx Security**: web tool that scans websites for common vulnerabilities and checks credential exposure. Final project, built in a team of two.
+
+## Stack
+
+- **Web:** TypeScript, JavaScript, Next.js, PHP, HTML, CSS
+- **Mobile:** Flutter, Dart
+- **Data:** PostgreSQL, MySQL, Prisma, Firebase
+- **Tools:** Git, GitHub, Linux, VirtualBox, network troubleshooting
+
+## Contact
+
+- Portfolio: [portofolio-azka-saputra.vercel.app](https://portofolio-azka-saputra.vercel.app/)
+- LinkedIn: [maulana-azka-rifki-saputra](https://www.linkedin.com/in/maulana-azka-rifki-saputra/)
+- Email: azkasaputra.dev@gmail.com
